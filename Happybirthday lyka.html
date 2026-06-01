@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Lyka 🎂</title>
+
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        font-family: 'Segoe UI', sans-serif;
+    }
+
+    body{
+        background: linear-gradient(135deg,#ff9a9e,#fad0c4);
+        height:100vh;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        overflow:hidden;
+    }
+
+    .card{
+        background:white;
+        padding:40px;
+        border-radius:25px;
+        text-align:center;
+        max-width:700px;
+        box-shadow:0 10px 30px rgba(0,0,0,0.2);
+        animation: float 3s ease-in-out infinite;
+    }
+
+    h1{
+        color:#ff4f81;
+        font-size:3rem;
+        margin-bottom:15px;
+    }
+
+    p{
+        font-size:1.1rem;
+        color:#555;
+        line-height:1.8;
+    }
+
+    .heart{
+        font-size:2rem;
+        animation: pulse 1.5s infinite;
+    }
+
+    @keyframes pulse{
+        0%{transform:scale(1);}
+        50%{transform:scale(1.2);}
+        100%{transform:scale(1);}
+    }
+
+    @keyframes float{
+        0%,100%{transform:translateY(0);}
+        50%{transform:translateY(-10px);}
+    }
+
+    .balloon{
+        position:absolute;
+        font-size:40px;
+        animation: rise 10s linear infinite;
+    }
+
+    @keyframes rise{
+        from{
+            transform:translateY(100vh);
+        }
+        to{
+            transform:translateY(-150px);
+        }
+    }
+</style>
+</head>
+<body>
+
+<div class="balloon" style="left:10%; animation-delay:0s;">🎈</div>
+<div class="balloon" style="left:30%; animation-delay:2s;">🎈</div>
+<div class="balloon" style="left:50%; animation-delay:4s;">🎈</div>
+<div class="balloon" style="left:70%; animation-delay:1s;">🎈</div>
+<div class="balloon" style="left:90%; animation-delay:3s;">🎈</div>
+
+<div class="card">
+    <h1>🎉 Happy 16th Birthday, Lyka! 🎂</h1>
+
+    <p>
+Hii Poo Happy 16 birthdaaay Wishing you lots of happiness, 
+      good health and success in everything you do Enjoy your day 
+      Make a lots of memories new friends sa new school mo and Dont forgeet
+      to be happy even though may pinagdadaanan kang mahiraap
+      Have a amazing birthday Po Happy birthday
+    </p>
+
+    <br>
+
+    <p>
+        Manatili kang mabait, maganda, at kahanga-hangang tao.
+        Pagpalain ka nawa ng Diyos palagi. 💖✨
+    </p>
+
+    <br>
+
+    <div class="heart">❤️</div>
+
+    <h3>From Daniel 💌</h3>
+</div>
+
+</body>
+</html>
